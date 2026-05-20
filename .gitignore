@@ -1,0 +1,12 @@
+# Generated files
+debug/
+target/
+
+# Remove Cargo.lock from gitignore if creating an executable
+Cargo.lock
+
+# Backup files
+**/*.rs.bk
+
+# MSVC
+*.pdb
